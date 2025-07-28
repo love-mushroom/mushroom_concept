@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "mushroom_concept:xuan_steel"
+  },
+  "result": {
+    "fluid": "mushroom_concept:molten_xuan_steel",
+    "amount": 90
+  },
+  "temperature": 1400,
+  "time": 20
+}

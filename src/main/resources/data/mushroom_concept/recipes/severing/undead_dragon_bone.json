@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:severing",
+  "entity": {
+    "types": [
+      "cataclysm:ancient_remnant"
+    ]
+  },
+  "result": {
+    "count": 3,
+    "item": "mushroom_concept:undead_dragon_bone"
+  }
+}

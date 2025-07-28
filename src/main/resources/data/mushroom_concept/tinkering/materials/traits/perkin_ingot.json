@@ -1,0 +1,12 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "mushroom_concept:star_light"
+    },
+    {
+      "level": 1,
+      "name": "tconstruct:throwing"
+    }
+  ]
+}

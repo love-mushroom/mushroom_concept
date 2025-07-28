@@ -1,0 +1,13 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "item": "tconstruct:pattern"
+  },
+  "cast_consumed": true,
+  "cooling_time": 20,
+  "fluid": {
+    "amount": 90,
+    "fluid": "mushroom_concept:molten_almighty"
+  },
+  "result": "mushroom_concept:almighty_ban"
+}

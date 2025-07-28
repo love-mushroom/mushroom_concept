@@ -1,0 +1,24 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "mushroom_concept:red_heart"
+    },
+    {
+      "level": 1,
+      "name": "mushroom_concept:exquisite"
+    },
+    {
+      "name": "cloudertinker:twilight",
+      "level": 1
+    },
+    {
+      "name": "cloudertinker:minotaurcharge",
+      "level": 1
+    },
+    {
+      "name": "tconstruct:golden",
+      "level": 1
+    }
+  ]
+}

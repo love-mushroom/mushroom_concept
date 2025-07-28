@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "name": "tconstruct:molten_obsidian",
+      "amount": 500
+    },
+    {
+      "name": "tconstruct:molten_debris",
+      "amount": 90
+    },
+    {
+      "name": "tconstruct:scorched_stone",
+      "amount": 500
+    }
+  ],
+  "result": {
+    "fluid": "mushroom_concept:molten_xuan_steel",
+    "amount": 90
+  },
+  "temperature": 1400
+}

@@ -27,7 +27,7 @@
         "tconstruct:attack_damage": 4.0,
         "tconstruct:attack_speed": 1.4,
         "tconstruct:block_amount": 50,
-        "tconstruct:block_angle": 90.0,
+        "tconstruct:block_angle": 120.0,
         "tconstruct:use_item_speed": 1
       }
     },

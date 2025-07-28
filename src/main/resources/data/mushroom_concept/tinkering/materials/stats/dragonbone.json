@@ -23,6 +23,15 @@
       "draw_speed": 0.05,
       "durability": 520,
       "velocity": 0.05
-    }
+    },
+    "tconstruct:arrow_shaft": {}
+  },
+  "tinkers_ingenuity:curio_extra": {},
+  "tinkers_ingenuity:curio_main": {
+    "curio_armor": 0,
+    "curio_max_health": 2.0,
+    "curio_melee_attack": 0.2,
+    "curio_movement_speed": 0.05,
+    "curio_projectile_attack": 0.2
   }
 }

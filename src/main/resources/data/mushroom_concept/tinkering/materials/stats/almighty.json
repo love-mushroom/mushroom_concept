@@ -1,0 +1,68 @@
+{
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:grip": {
+      "accuracy": 0.15,
+      "durability": 0.25,
+      "melee_damage": 4
+    },
+    "tconstruct:handle": {
+      "durability": 0.25,
+      "melee_damage": 0.1,
+      "melee_speed": 0.15,
+      "mining_speed": 0.1
+    },
+    "tconstruct:head": {
+      "durability": 1280,
+      "melee_attack": 3,
+      "mining_speed": 9,
+      "mining_tier": "minecraft:netherite"
+    },
+    "tconstruct:limb": {
+      "accuracy": 0.15,
+      "draw_speed": 0.15,
+      "durability": 1060,
+      "velocity": 0.15
+    },
+    "tconstruct:maille": {},
+    "tconstruct:plating_sheild": {
+      "armor": 2.0,
+      "durability": 1155,
+      "knockback_resistance": 0.05,
+      "toughness": 3.0
+    },
+    "tconstruct:plating_boots": {
+      "armor": 2.0,
+      "durability": 455,
+      "knockback_resistance": 0.05,
+      "toughness": 3.0
+    },
+    "tconstruct:plating_chestplate": {
+      "armor": 7.0,
+      "durability": 560,
+      "knockback_resistance": 0.05,
+      "toughness": 3.0
+    },
+    "tconstruct:plating_helmet": {
+      "armor": 2.0,
+      "durability": 385,
+      "knockback_resistance": 0.05,
+      "toughness": 3.0
+    },
+    "tconstruct:plating_leggings": {
+      "armor": 5.0,
+      "durability": 525,
+      "knockback_resistance": 0.05,
+      "toughness": 3.0
+    },
+    "tconstruct:arrow_shaft": {},
+    "tinkers_ingenuity:curio_extra": {},
+    "tinkers_ingenuity:curio_main": {
+      "curio_armor": 0.15,
+      "curio_max_health": 15.0,
+      "curio_melee_attack": 0.15,
+      "curio_movement_speed": 0.1,
+      "curio_projectile_attack": 0.15
+    }
+  }
+}

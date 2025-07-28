@@ -1,0 +1,23 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "cataclysm:witherite_ingot"
+    },
+    {
+      "item": "cataclysm:meat_shredder"
+    },
+    {
+      "item": "cataclysm:witherite_ingot"
+    }
+  ],
+  "level": 1,
+  "result": "mushroom_concept:meat_grinder",
+  "slots": {
+    "abilities": 2
+  },
+  "tools": {
+    "tag": "tconstruct:modifiable"
+  }
+}

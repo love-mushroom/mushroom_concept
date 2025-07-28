@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:material_fluid",
+  "input": "mushroom_concept:red_cow",
+  "fluid": {
+    "fluid": "cloudertinker:molten_minogold",
+    "amount": 90
+  },
+  "temperature": 10,
+  "output": "mushroom_concept:red_cow"
+}

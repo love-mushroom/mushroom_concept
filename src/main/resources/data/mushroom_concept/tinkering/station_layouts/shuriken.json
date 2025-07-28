@@ -26,10 +26,10 @@
     },
     {
       "filter": {
-        "item": "tconstruct:tool_handle"
+        "item": "mushroom_concept:entity_box"
       },
-      "icon": "tconstruct:tool_handle",
-      "translation_key": "item.tconstruct.tool_handle",
+      "icon": "mushroom_concept:entity_box",
+      "translation_key": "item.mushroom_concept.entity_box",
       "x": 25,
       "y": 46
     },

@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:material_fluid",
+  "input": "tconstruct:steel",
+  "fluid": {
+    "fluid": "tinkers_ingenuity:dragon_breath",
+    "amount": 100
+  },
+  "temperature": 10,
+  "output": "mushroom_concept:dragon_steel"
+}

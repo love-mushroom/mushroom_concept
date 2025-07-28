@@ -1,5 +1,13 @@
 {
   "values": [
-    "mushroom_concept:shroomitezhua"
+    "mushroom_concept:shroomitezhua",
+    {
+      "id": "mushroom_concept:bullet",
+      "required": false
+    },
+    {
+      "id": "mushroom_concept:gun",
+      "required": false
+    }
   ]
 }

@@ -9,15 +9,23 @@
     "mushroom_concept:shuriken",
     "mushroom_concept:mao_gun",
     {
-      "id":"tinkers_thinking:repeating_crossbow",
+      "id": "mushroom_concept:bullet",
       "required": false
     },
     {
-      "id":"tinkers_thinking:mace",
+      "id": "mushroom_concept:gun",
       "required": false
     },
     {
-      "id":"sakuratinker:blade_convergence",
+      "id": "tinkers_thinking:repeating_crossbow",
+      "required": false
+    },
+    {
+      "id": "tinkers_thinking:mace",
+      "required": false
+    },
+    {
+      "id": "sakuratinker:blade_convergence",
       "required": false
     }
   ]

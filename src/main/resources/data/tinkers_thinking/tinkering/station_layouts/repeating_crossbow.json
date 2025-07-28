@@ -15,15 +15,6 @@
     },
     {
       "filter": {
-        "item": "tconstruct:bow_grip"
-      },
-      "icon": "tconstruct:bow_grip",
-      "translation_key": "item.tconstruct.bow_grip",
-      "x": 45,
-      "y": 30
-    },
-    {
-      "filter": {
         "item": "tconstruct:bowstring"
       },
       "icon": "tconstruct:bowstring",

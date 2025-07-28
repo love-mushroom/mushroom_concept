@@ -8,5 +8,13 @@
       "level": 2,
       "name": "tconstruct:pierce"
     }
-  ]
+  ],
+  "perStat": {
+    "tconstruct:ammo": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:dragon_angry_ammo"
+      }
+    ]
+  }
 }

@@ -1,0 +1,23 @@
+{
+  "type": "tconstruct:modifier",
+  "allow_crystal": true,
+  "inputs": [
+    {
+      "item": "mushroom_concept:blood_ball"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "mushroom_concept:entity_box"
+    }
+  ],
+  "level": 1,
+  "result": "mushroom_concept:day_of_shooting_the_lover",
+  "slots": {
+    "abilities": 1
+  },
+  "tools": {
+    "tag": "tconstruct:modifiable/ranged/bows"
+  }
+}

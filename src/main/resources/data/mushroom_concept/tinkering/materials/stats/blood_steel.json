@@ -49,8 +49,8 @@
       "knockback_resistance": 0.05,
       "toughness": 3.0
     },
-    "tinkers_ingenious:curio_extra": {},
-    "tinkers_ingenious:curio_main": {
+    "tinkers_ingenuity:curio_extra": {},
+    "tinkers_ingenuity:curio_main": {
       "curio_armor": 0.2,
       "curio_max_health": 12.0,
       "curio_melee_attack": 0.18,

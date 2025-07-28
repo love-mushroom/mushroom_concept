@@ -4,6 +4,9 @@
   "pattern": "tconstruct:boots_plating",
   "pattern_item": [
     {
+      "item": "mushroom_concept:almighty_ban"
+    },
+    {
       "tag": "tconstruct:patterns/default"
     },
     {

@@ -1,0 +1,20 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "mushroom_concept:almighty"
+    }
+  ],
+  "perStat": {
+    "tconstruct:ammo": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:almighty_ammo"
+      },
+      {
+        "level": 1,
+        "name": "mushroom_concept:compress"
+      }
+    ]
+  }
+}

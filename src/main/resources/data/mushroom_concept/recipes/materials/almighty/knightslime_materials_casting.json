@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material_fluid",
+  "fluid": {
+    "name": "mushroom_concept:molten_almighty",
+    "amount": 90
+  },
+  "temperature": 1200,
+  "output": "mushroom_concept:almighty"
+}

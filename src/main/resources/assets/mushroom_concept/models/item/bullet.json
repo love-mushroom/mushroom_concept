@@ -1,0 +1,23 @@
+{
+  "loader": "tconstruct:tool",
+  "parent": "tconstruct:item/base/bow",
+  "textures": {
+    "grip_bottom": "mushroom_concept:item/tool/bullet/gun1",
+    "grip_top": "mushroom_concept:item/tool/bullet/gun3",
+    "limb": "mushroom_concept:item/tool/bullet/gun2"
+  },
+  "parts": [
+    {
+      "name": "grip_bottom",
+      "index": 0
+    },
+    {
+      "name": "grip_top",
+      "index": 1
+    },
+    {
+      "name": "limb",
+      "index": 2
+    }
+  ]
+}

@@ -19,7 +19,7 @@ plugins {
 }
 apply plugin: 'org.spongepowered.mixin'
 
-version = "1.0.7"
+version = "1.2.3"
 group = "com.mogumogumo.mushroom_concept"
 
 base {

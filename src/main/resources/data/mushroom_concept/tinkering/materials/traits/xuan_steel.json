@@ -1,0 +1,20 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "mushroom_concept:without_restraint"
+    }
+  ],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:without_restraint_armor"
+      },
+      {
+        "level": 1,
+        "name": "mushroom_concept:other_dao"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:material_fluid",
+  "input": "tconstruct:iron",
+  "fluid": {
+    "fluid": "tconstruct:molten_rose_gold",
+    "amount": 90
+  },
+  "temperature": 10,
+  "output": "mushroom_concept:red_maple"
+}

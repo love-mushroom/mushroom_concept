@@ -1,6 +1,22 @@
 {
+  "condition": {
+    "values": [
+      {
+        "prop": "force_integration_materials",
+        "type": "tconstruct:config"
+      },
+      {
+        "value": {
+          "tag": "composite_material:allay_steel_tools",
+          "type": "forge:tag_empty"
+        },
+        "type": "forge:not"
+      }
+    ],
+    "type": "forge:or"
+  },
   "craftable": true,
-  "tier": 3,
+  "tier": 5,
   "sortOrder": 6,
   "hidden": false
 }

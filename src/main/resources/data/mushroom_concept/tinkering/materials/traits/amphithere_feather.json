@@ -11,6 +11,12 @@
         "level": 1,
         "name": "mushroom_concept:flying_knockback_armor"
       }
+    ],
+    "tconstruct:ammo": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:in_sky"
+      }
     ]
   }
 }

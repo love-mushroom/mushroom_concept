@@ -1,0 +1,30 @@
+{
+  "default": [
+    {
+      "level": 1,
+      "name": "mushroom_concept:red_heart"
+    },
+    {
+      "level": 1,
+      "name": "mushroom_concept:exquisite"
+    }
+  ],
+  "perStat": {
+    "tconstruct:armor": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:red_heart_armor"
+      },
+      {
+        "level": 1,
+        "name": "mushroom_concept:exquisite"
+      }
+    ],
+    "tinkers_ingenuity:curio": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:red_heart_c"
+      }
+    ]
+  }
+}

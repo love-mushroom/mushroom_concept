@@ -11,6 +11,12 @@
         "level": 1,
         "name": "mushroom_concept:fire_armor"
       }
+    ],
+    "tinkers_ingenuity:curio": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:fire_c"
+      }
     ]
   }
 }

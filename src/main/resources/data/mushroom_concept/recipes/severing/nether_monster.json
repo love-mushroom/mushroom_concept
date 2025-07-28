@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:severing",
+  "entity": {
+    "types": [
+      "cataclysm:netherite_monstrosity"
+    ]
+  },
+  "result": {
+    "count": 3,
+    "item": "mushroom_concept:nether_monster"
+  }
+}

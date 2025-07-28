@@ -1,0 +1,14 @@
+{
+  "perStat": {
+    "tconstruct:ammo": [
+      {
+        "level": 1,
+        "name": "mushroom_concept:fusion"
+      },
+      {
+        "level": 1,
+        "name": "mushroom_concept:entropy_reduction"
+      }
+    ]
+  }
+}

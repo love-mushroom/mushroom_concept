@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "tconstruct:grip": {
+      "accuracy": 0.5,
+      "durability": 0,
+      "melee_damage": 0
+    },
+    "tconstruct:limb": {
+      "accuracy": 0.15,
+      "draw_speed": 0.25,
+      "durability": 230,
+      "velocity": 0
+    },
+    "tconstruct:arrow_shaft": {}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "tconstruct:alloy",
+  "inputs": [
+    {
+      "name": "tconstruct:molten_steel",
+      "amount": 900
+    },
+    {
+      "name": "tconstruct:molten_netherite",
+      "amount": 270
+    },
+    {
+      "name": "tconstruct:molten_rose_gold",
+      "amount": 810
+    }
+  ],
+  "result": {
+    "fluid": "mushroom_concept:molten_almighty",
+    "amount": 90
+  },
+  "temperature": 1200
+}

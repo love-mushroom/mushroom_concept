@@ -1,18 +1,20 @@
 package com.mogumogumo.mushroom_concept.register;
 
 import com.mogumogumo.mushroom_concept.modifiers.*;
+import com.mogumogumo.mushroom_concept.modifiers.Mc.meat_grinder;
 import com.mogumogumo.mushroom_concept.modifiers.Tool.Guohun;
 import com.mogumogumo.mushroom_concept.modifiers.Tool.MaoGun;
+import com.mogumogumo.mushroom_concept.modifiers.Tool.save;
+import com.mogumogumo.mushroom_concept.modifiers.Tool.six_degrees_freedom;
 import slimeknights.tconstruct.library.modifiers.util.ModifierDeferredRegister;
 import slimeknights.tconstruct.library.modifiers.util.StaticModifier;
 
-import static com.mogumogumo.mushroom_concept.mushroom_concept.MODID;
+import static com.mogumogumo.mushroom_concept.Mushroom_Concept.MODID;
 
 public class MushCmodifiers {
     public static ModifierDeferredRegister MODIFIERS = ModifierDeferredRegister.create(MODID);
 
     public static final StaticModifier<Guohun> guohunStaticModifier = MODIFIERS.register("guo_hun", Guohun::new);
-
 
     public static final StaticModifier<amethyst_armor> amethystArmorStaticModifier = MODIFIERS.register("amethyst_armor", amethyst_armor::new);
     public static final StaticModifier<Ratcoppertion> RATCOPPERTION_STATIC_MODIFIER = MODIFIERS.register("ratcoppertion", Ratcoppertion::new);
@@ -22,11 +24,31 @@ public class MushCmodifiers {
     public static final StaticModifier<stone> stoneStaticModifier = MODIFIERS.register("stone", stone::new);
     public static final StaticModifier<Kirakira> KIRAKIRA_STATIC_MODIFIER = MODIFIERS.register("kirakira", Kirakira::new);
     public static final StaticModifier<fire> fireStaticModifier = MODIFIERS.register("fire", fire::new);
+    public static final StaticModifier<coal_grass> coal_grass = MODIFIERS.register("coal_grass", coal_grass::new);
+    public static final StaticModifier<almighty> almighty = MODIFIERS.register("almighty", almighty::new);
+    public static final StaticModifier<Zidonghua> zidonghua = MODIFIERS.register("zidonghua", Zidonghua::new);
+    public static final StaticModifier<dragon_fire> dragon_fire = MODIFIERS.register("dragon_fire", dragon_fire::new);
+    public static final StaticModifier<dragonwork> dragonwork = MODIFIERS.register("dragonwork", dragonwork::new);
+    public static final StaticModifier<immortal> immortal = MODIFIERS.register("immortal", immortal::new);
+    public static final StaticModifier<gui> gui = MODIFIERS.register("gui", gui::new);
+    public static final StaticModifier<torrent> torrent = MODIFIERS.register("torrent", torrent::new);
+    public static final StaticModifier<data_show> data_show = MODIFIERS.register("data_show", data_show::new);
+    public static final StaticModifier<fearless> fearless = MODIFIERS.register("fearless", fearless::new);
+    public static final StaticModifier<nutrition> nutrition = MODIFIERS.register("nutrition", nutrition::new);
+    public static final StaticModifier<gold_nutrition> gold_nutrition = MODIFIERS.register("gold_nutrition", gold_nutrition::new);
+    public static final StaticModifier<EtheriteArmor> EtheriteArmor = MODIFIERS.register("etherite_armor", EtheriteArmor::new);
+    public static final StaticModifier<tease> tease = MODIFIERS.register("tease", tease::new);
+    public static final StaticModifier<exquisite> exquisite = MODIFIERS.register("exquisite", exquisite::new);
+    public static final StaticModifier<red_heart> red_heart = MODIFIERS.register("red_heart", red_heart::new);
+    public static final StaticModifier<red_heart_armor> red_heart_armor = MODIFIERS.register("red_heart_armor", red_heart_armor::new);
+    public static final StaticModifier<almighty_ammo> almighty_ammo = MODIFIERS.register("almighty_ammo", almighty_ammo::new);
     public static final StaticModifier<Outplane> OUT_PLANE_STATIC_MODIFIER = MODIFIERS.register("out_plane", Outplane::new);
     public static final StaticModifier<Prideful> PRIDEFUL_STATIC_MODIFIER = MODIFIERS.register("prideful", Prideful::new);
     public static final StaticModifier<Vengeful> VENGEFUL_STATIC_MODIFIER = MODIFIERS.register("vengeful", Vengeful::new);
     public static final StaticModifier<Grandeur> GRANDEUR_STATIC_MODIFIER = MODIFIERS.register("grandeur", Grandeur::new);
     public static final StaticModifier<Yaoforging> Yaoforging = MODIFIERS.register("yao_forging", Yaoforging::new);
+    public static final StaticModifier<fusion> fusion = MODIFIERS.register("fusion", fusion::new);
+    public static final StaticModifier<no_see> no_see = MODIFIERS.register("no_see", no_see::new);
     public static final StaticModifier<dragon_angry> dragon_angryStaticModifier = MODIFIERS.register("dragon_angry", dragon_angry::new);
     public static final StaticModifier<dread> dreadStaticModifier = MODIFIERS.register("dread", dread::new);
     public static final StaticModifier<mundane> mundaneStaticModifier = MODIFIERS.register("mundane", mundane::new);
@@ -48,8 +70,14 @@ public class MushCmodifiers {
     public static final StaticModifier<wound_heal> wound_heal = MODIFIERS.register("wound_heal", wound_heal::new);
     public static final StaticModifier<Currents> CURRENTS_STATIC_MODIFIER = MODIFIERS.register("currents", Currents::new);
     public static final StaticModifier<myrmex> myrmexStaticModifier = MODIFIERS.register("myrmex", myrmex::new);
+    public static final StaticModifier<other_dao> other_dao = MODIFIERS.register("other_dao", other_dao::new);
+    public static final StaticModifier<without_restraint_armor> without_restraint_armor = MODIFIERS.register("without_restraint_armor", without_restraint_armor::new);
+    public static final StaticModifier<without_restraint> without_restraint = MODIFIERS.register("without_restraint", without_restraint::new);
+    public static final StaticModifier<i_am_legend_fu> i_am_legend_fu = MODIFIERS.register("i_am_legend_fu", i_am_legend_fu::new);
+    public static final StaticModifier<i_am_legend_dun> i_am_legend_dun = MODIFIERS.register("i_am_legend_dun", i_am_legend_dun::new);
     public static final StaticModifier<Etherite> etheriteStaticModifier = MODIFIERS.register("etherite", Etherite::new);
-    public static final StaticModifier<EchoiumArmor> getEchoiumArmorStaticModifier = MODIFIERS.register("etherite_armor", EchoiumArmor::new);
+    public static final StaticModifier<meat_grinder> meat_grinder = MODIFIERS.register("meat_grinder", meat_grinder::new);
+    public static final StaticModifier<day_of_shooting_the_lover> day_of_shooting_the_lover = MODIFIERS.register("day_of_shooting_the_lover", day_of_shooting_the_lover::new);
     public static final StaticModifier<EtheriteAll> etheriteAllStaticModifier = MODIFIERS.register("etherite_all", EtheriteAll::new);
     public static final StaticModifier<Echoium> echoiumStaticModifier = MODIFIERS.register("echoium", Echoium::new);
     public static final StaticModifier<EchoiumArmor> echoiumArmorStaticModifier = MODIFIERS.register("echoium_armor", EchoiumArmor::new);
@@ -64,7 +92,12 @@ public class MushCmodifiers {
     public static final StaticModifier<Runriotarmor> runriotarmorStaticModifier = MODIFIERS.register("run_riot_armor", Runriotarmor::new);
     public static final StaticModifier<Waveagain> waveagainStaticModifier = MODIFIERS.register("wave_again", Waveagain::new);
     public static final StaticModifier<Waveagainarmor> waveagainarmorStaticModifier = MODIFIERS.register("wave_again_armor", Waveagainarmor::new);
-    public static final StaticModifier<Endspeed>endspeedStaticModifier  = MODIFIERS.register("endspeed", Endspeed::new);
+    public static final StaticModifier<Endspeed> endspeedStaticModifier = MODIFIERS.register("endspeed", Endspeed::new);
+    public static final StaticModifier<ZeroHand> zeroHandStaticModifier = MODIFIERS.register("zero_hand", ZeroHand::new);
+    public static final StaticModifier<sea_tears> sea_tears = MODIFIERS.register("sea_tears", sea_tears::new);
+    public static final StaticModifier<save> save = MODIFIERS.register("save", save::new);
+    public static final StaticModifier<six_degrees_freedom> six_degrees_freedom = MODIFIERS.register("six_degrees_freedom", six_degrees_freedom::new);
+    public static final StaticModifier<raging_thunder> raging_thunder = MODIFIERS.register("raging_thunder", raging_thunder::new);
     public static final StaticModifier<Principleofsufficientreason> principleofsufficientreasonStaticModifier = MODIFIERS.register("principle_of_sufficient_reason", Principleofsufficientreason::new);
     public static final StaticModifier<ancient_tinker> ancientTinkerStaticModifier = MODIFIERS.register("ancient_tinker", ancient_tinker::new);
 }

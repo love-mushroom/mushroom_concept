@@ -1,0 +1,61 @@
+{
+  "stats": {
+    "tconstruct:binding": {},
+    "tconstruct:bowstring": {},
+    "tconstruct:grip": {
+      "accuracy": 0.15,
+      "durability": -0.15,
+      "melee_damage": 3.0
+    },
+    "tconstruct:handle": {
+      "durability": -0.25,
+      "melee_damage": 0.15,
+      "melee_speed": 0.1,
+      "mining_speed": 0
+    },
+    "tconstruct:head": {
+      "durability": 450,
+      "melee_attack": 3,
+      "mining_speed": 6.0,
+      "mining_tier": "minecraft:iron"
+    },
+    "tconstruct:limb": {
+      "accuracy": 0.1,
+      "draw_speed": 0.1,
+      "durability": 275,
+      "velocity": 0.25
+    },
+    "tconstruct:maille": {},
+    "tconstruct:plating_boots": {
+      "armor": 1.5,
+      "durability": 217
+    },
+    "tconstruct:plating_chestplate": {
+      "armor": 5.5,
+      "durability": 244
+    },
+    "tconstruct:plating_helmet": {
+      "armor": 2.5,
+      "durability": 199
+    },
+    "tconstruct:plating_leggings": {
+      "armor": 3.5,
+      "durability": 235
+    },
+    "tconstruct:plating_shield": {
+      "durability": 362
+    },
+    "tconstruct:skull": {
+      "armor": 1.5,
+      "durability": 375
+    },
+    "tinkers_ingenuity:curio_extra": {},
+    "tinkers_ingenuity:curio_main": {
+      "curio_armor": 0,
+      "curio_max_health": 25.0,
+      "curio_melee_attack": 0.1,
+      "curio_movement_speed": 0.08,
+      "curio_projectile_attack": 0.08
+    }
+  }
+}

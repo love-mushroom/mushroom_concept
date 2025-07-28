@@ -1,5 +1,14 @@
 {
   "parts": [
+    {
+      "path": "mushroom_concept:item/tool/entity",
+      "stat_type": "tconstruct:binding"
+    },
+    {
+      "path": "mushroom_concept:item/tool/shield_thing",
+      "stat_type": "tconstruct:plating_shield"
+    },
+
     {"path": "mushroom_concept:item/tool/shroom/1", "stat_type": "tconstruct:head"},
     {"path": "mushroom_concept:item/tool/shroom/2", "stat_type": "tconstruct:head"},
     {"path": "mushroom_concept:item/tool/shroom/3", "stat_type": "tconstruct:head"},
@@ -14,9 +23,22 @@
     {"path": "mushroom_concept:item/tool/shuriken/shuriken2", "stat_type": "tconstruct:head"},
     {"path": "mushroom_concept:item/tool/shuriken/shuriken3", "stat_type": "tconstruct:head"},
     {"path": "mushroom_concept:item/tool/shuriken/shuriken4", "stat_type": "tconstruct:head"},
-
-    {"path": "mushroom_concept:fluid/slime/flowing", "stat_type": "tconstruct:head"},
-    {"path": "mushroom_concept:fluid/slime/still", "stat_type": "tconstruct:head"},
+    {
+      "path": "mushroom_concept:item/tool/gun/gun1",
+      "stat_type": "tconstruct:head"
+    },
+    {
+      "path": "mushroom_concept:item/tool/gun/gun2",
+      "stat_type": "tconstruct:handle"
+    },
+    {
+      "path": "mushroom_concept:item/tool/gun/gun3",
+      "stat_type": "tconstruct:head"
+    },
+    {
+      "path": "mushroom_concept:item/tool/gun/gun4",
+      "stat_type": "tconstruct:handle"
+    },
     {"path": "mushroom_concept:fluid/none1/flowing", "stat_type": "tconstruct:head"},
     {"path": "mushroom_concept:fluid/none1/still", "stat_type": "tconstruct:head"}
   ],

@@ -1,0 +1,9 @@
+{
+  "type": "tconstruct:material",
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "value": 1,
+  "needed": 1,
+  "material": "mushroom_concept:coal#coal"
+}

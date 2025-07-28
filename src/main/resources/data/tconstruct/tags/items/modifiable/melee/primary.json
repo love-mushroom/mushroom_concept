@@ -1,6 +1,14 @@
 {
   "replace": false,
   "values": [
-    "mushroom_concept:shuriken"
+    "mushroom_concept:shuriken",
+    {
+      "id": "mushroom_concept:bullet",
+      "required": false
+    },
+    {
+      "id": "mushroom_concept:gun",
+      "required": false
+    }
   ]
 }
