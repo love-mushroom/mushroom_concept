@@ -1,0 +1,10 @@
+{
+  "type": "tconstruct:melting_fuel",
+  "duration": 120,
+  "fluid": {
+    "amount": 50,
+    "fluid": "tinkerscalibration:dragonbreath"
+  },
+  "rate": 22,
+  "temperature": 2200
+}
