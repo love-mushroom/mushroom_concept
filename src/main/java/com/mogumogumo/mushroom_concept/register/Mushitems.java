@@ -1,12 +1,14 @@
 package com.mogumogumo.mushroom_concept.register;
 
 import com.mogumogumo.mushroom_concept.Mushroom_Concept;
+import com.mogumogumo.mushroom_concept.fox_sword.item.FoxSwordItem;
 import com.mogumogumo.mushroom_concept.tool.MushCrToolDefinitions;
 import com.mogumogumo.mushroom_concept.tool.tinkertool.Maogun;
 import com.mogumogumo.mushroom_concept.tool.tinkertool.Nineringlargesword;
 import com.mogumogumo.mushroom_concept.tool.tinkertool.shroomite_zhua;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Tiers;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -27,6 +29,7 @@ import java.util.function.Supplier;
 import static com.mogumogumo.mushroom_concept.Mushroom_Concept.MODID;
 
 public class Mushitems {
+    public static final RegistryObject<Item> fox_sword = ITEM.register("fox_sword", () -> new FoxSwordItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()));
     public static final ItemDeferredRegisterExtension OTHER_ITEM = new ItemDeferredRegisterExtension(MODID);
     public static final DeferredRegister<Item> ITEM = DeferredRegister.create(Registries.ITEM, MODID);
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, "mushroom_concept");
@@ -43,7 +46,6 @@ public class Mushitems {
     public static final ItemObject<ToolPartItem> entity_box = OTHER_ITEM.register("entity_box", () -> new ToolPartItem(PART, StatlessMaterialStats.BINDING.getIdentifier()));
     private static final Item.Properties CASTS = (new Item.Properties()).stacksTo(64);
     public static final CastItemObject shield_thing_cast = OTHER_ITEM.registerCast(shield_thing, CASTS);
-    public static List<RegistryObject<Item>> commonItem = new ArrayList<>(List.of());
     public static final Supplier<Item> blood_ball = registerCommonMaterials(ITEM, "blood_ball", () -> new Item(new Item.Properties().food(MushFood.blood_ball)));
     public static final Supplier<Item> blood_steel = registerCommonMaterials(ITEM, "blood_steel", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> almighty = registerCommonMaterials(ITEM, "almighty", () -> new Item(new Item.Properties()));
@@ -59,6 +61,8 @@ public class Mushitems {
     public static final Supplier<Item> chariot_slime = registerCommonMaterials(ITEM, "chariot_slime", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> rat_reinforcement = registerCommonMaterials(ITEM, "rat_reinforcement", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> chimera_beta = registerCommonMaterials(ITEM, "chimera_beta", () -> new Mushnewitem(new Item.Properties()));
+    public static List<RegistryObject<Item>> commonItem = new ArrayList<>(List.of());
+
     public static List<RegistryObject<Item>> toolsAndParts = new ArrayList<>(List.of());
 
     public Mushitems() {

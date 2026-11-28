@@ -25,6 +25,7 @@ public class Mushroom_Concept {
         MushCmodifiers.MODIFIERS.register(bus);
         MushCfuilds.FLUIDS.register(bus);
         Mushitems.register(bus);
+        MushEntity.ENTITY_TYPES.register(bus);
         MushCEffects.EFFECT.register(bus);
         MushTab.creative_mode_tab.register(bus);
         if (gun) {

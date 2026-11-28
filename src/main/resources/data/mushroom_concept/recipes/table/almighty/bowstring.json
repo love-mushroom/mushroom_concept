@@ -1,0 +1,11 @@
+{
+  "type": "tconstruct:part_builder",
+  "cost": 1,
+  "pattern": "tconstruct:bowstring",
+  "pattern_item": {
+    "item": "mushroom_concept:almighty_ban"
+  },
+  "result": {
+    "item": "tconstruct:bowstring"
+  }
+}

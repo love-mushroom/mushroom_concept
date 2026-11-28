@@ -1,0 +1,14 @@
+{
+  "type": "tconstruct:part_builder",
+  "allow_uncraftable": true,
+  "cost": 1,
+  "pattern": "tconstruct:fletching",
+  "pattern_item": [
+    {
+      "item": "mushroom_concept:almighty_ban"
+    }
+  ],
+  "result": {
+    "item": "tconstruct:fletching"
+  }
+}
