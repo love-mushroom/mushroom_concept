@@ -29,9 +29,10 @@ import java.util.function.Supplier;
 import static com.mogumogumo.mushroom_concept.Mushroom_Concept.MODID;
 
 public class Mushitems {
-    public static final RegistryObject<Item> fox_sword = ITEM.register("fox_sword", () -> new FoxSwordItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()));
+    public static List<RegistryObject<Item>> commonItem = new ArrayList<>();
     public static final ItemDeferredRegisterExtension OTHER_ITEM = new ItemDeferredRegisterExtension(MODID);
     public static final DeferredRegister<Item> ITEM = DeferredRegister.create(Registries.ITEM, MODID);
+    public static final RegistryObject<Item> fox_sword = ITEM.register("fox_sword", () -> new FoxSwordItem(Tiers.DIAMOND, 3, -2.4F, new Item.Properties()));
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, "mushroom_concept");
     public static final RegistryObject<Item> black_potato = ITEMS.register("black_potato", () -> new Item(new Item.Properties()));
     public static final RegistryObject<ModifiableItem> shuriken = ITEM.register("shuriken", () -> new ModifiableItem((new Item.Properties()).durability(-1).stacksTo(2), MushCrToolDefinitions.Feidao, 2));
@@ -61,7 +62,6 @@ public class Mushitems {
     public static final Supplier<Item> chariot_slime = registerCommonMaterials(ITEM, "chariot_slime", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> rat_reinforcement = registerCommonMaterials(ITEM, "rat_reinforcement", () -> new Item(new Item.Properties()));
     public static final Supplier<Item> chimera_beta = registerCommonMaterials(ITEM, "chimera_beta", () -> new Mushnewitem(new Item.Properties()));
-    public static List<RegistryObject<Item>> commonItem = new ArrayList<>(List.of());
 
     public static List<RegistryObject<Item>> toolsAndParts = new ArrayList<>(List.of());
 

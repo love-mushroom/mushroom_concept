@@ -176,6 +176,8 @@
   "modifier.mushroom_concept.red_heart_c.description": "增加10%最大生命",
   "modifier.mushroom_concept.red_heart_c.flavor": "明明是红桃",
 
+  "item.mushroom_concept.gaden": "圣园未花",
+  "mushroom_concept.item.tooltip.gaden": "？？？",
   "mushroom_concept.item.tooltip.qimeila": "§5路过§d浮云§9 贡献者材料",
   "item.mushroom_concept.chimera_beta": "§5奇§d美§9拉β",
   "material.mushroom_concept.chimera_beta": "§5奇§d美§9拉β",

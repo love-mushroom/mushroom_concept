@@ -127,6 +127,9 @@ minecraft {
 sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 repositories {
+    flatDir {
+        dir 'libs/forge'
+    }
     mavenLocal()
     maven { // SlimeKnights and JEI
         name 'DVS1 Maven FS'
@@ -147,12 +150,48 @@ mixin {
     config "${mod_id}.mixins.json"
 }
 
+// Local release jars use SRG names. Remap copies for userdev, including the
+// nested libraries that ForgeGradle's normal jar remapper does not visit.
+def devMappings = tasks.register('localModMappings', net.minecraftforge.gradle.mcp.tasks.DownloadMCPMappings) {
+    mappings.set(minecraft.getMappings())
+    output.set(layout.buildDirectory.file('localMods/mappings.zip'))
+}
+def remapLocalJar = { String name, source ->
+    tasks.register("remapLocal_${name}", net.minecraftforge.gradle.userdev.tasks.RenameJarSrg2Mcp) {
+        input.set(source)
+        mappings.set(devMappings.flatMap { it.output })
+        output.set(layout.buildDirectory.file("localMods/mapped/${name}"))
+    }.flatMap { it.output }
+}
+def ingenuity = file('libs/tinkers_ingenuity-1.1.6.jar')
+def unpackLibraries = tasks.register('unpackIngenuityLibraries', Sync) {
+    from(zipTree(ingenuity)) { include 'META-INF/jarjar/*.jar' }
+    into layout.buildDirectory.dir('localMods/unpacked')
+}
+def nestedJars = new java.util.zip.ZipFile(ingenuity).withCloseable { zip ->
+    zip.entries().findAll { it.name ==~ /META-INF\/jarjar\/[^\/]+\.jar/ }.collect { entry ->
+        def path = entry.name
+        remapLocalJar(new File(path).name, layout.file(unpackLibraries.map { new File(it.destinationDir, path) }))
+    }
+}
+def mappedIngenuity = remapLocalJar(ingenuity.name, ingenuity)
+def devIngenuity = tasks.register('devIngenuity', Zip) {
+    archiveFileName.set(ingenuity.name)
+    destinationDirectory.set(layout.buildDirectory.dir('localMods/dev'))
+    from(mappedIngenuity.map { zipTree(it) }) { exclude 'META-INF/jarjar/*.jar' }
+    into('META-INF/jarjar') { from nestedJars }
+}
+
 dependencies {
-    implementation fileTree(dir: 'libs', includes: ['*.jar'])
+    implementation files(devIngenuity.flatMap { it.archiveFile })
+    fileTree('libs') { include '*.jar'; exclude ingenuity.name }.each { jar ->
+        implementation files(remapLocalJar(jar.name, jar))
+    }
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
     annotationProcessor "org.spongepowered:mixin:${mixin_version}:processor"
     implementation fg.deobf("slimeknights.mantle:Mantle:${minecraft_version}-${mantle_version}")
     implementation fg.deobf("slimeknights.tconstruct:TConstruct:${minecraft_version}-${tic_version}")
+    runtimeOnly fg.deobf("top.theillusivec4.curios:curios-forge:5.14.1+${minecraft_version}")
     runtimeOnly fg.deobf("mezz.jei:jei-${jei_mc_version}-forge:${jei_version}")
 }
 
